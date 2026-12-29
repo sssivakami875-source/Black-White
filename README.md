@@ -13,7 +13,9 @@ Theme: Empowering MSMEs through Data-Driven Intelligence
 - Sivakami - Adi Shankara Institute of Engineering and Technology
 - Akshara - Adi Shankara Institute of Engineering and Technology
 
-**Hosted Project Link (if available):** Not hosted. Runs locally.
+**GitHub Repository:** https://github.com/sssivakami875-source/Black-White
+
+**Hosted Project Link (if available):** Not yet deployed publicly — runs locally (Streamlit: `http://localhost:8501`, React UI: `http://localhost:5173`). To deploy free in one click, connect this repo on [Streamlit Community Cloud](https://share.streamlit.io) with main file `app.py`.
 
 ## Project Description
 SmartStock AI is a local business intelligence app for small shops. It analyses sales, customers, suppliers and stock, forecasts demand, and recommends what to buy first with limited cash.
@@ -71,12 +73,21 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-### Run
+### Run (Streamlit App)
 ```bash
 .\.venv\Scripts\streamlit.exe run app.py
 ```
 
-Open http://localhost:5173. Use the Data Management page to upload your own files or download templates.
+Open **http://localhost:8501**. Use the **Data Management** page to upload your own files or download templates.
+
+### Run (React + Tailwind UI Prototype in `ui/`)
+```bash
+cd ui
+npm install
+npm run dev
+```
+
+Open **http://localhost:5173**.
 
 ## Screenshots
 Screenshots to be added.
