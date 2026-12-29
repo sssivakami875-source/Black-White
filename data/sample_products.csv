@@ -1,0 +1,13 @@
+product_id,product_name,category,current_stock,minimum_stock,selling_price,purchase_cost,lead_time_days,supplier_id,reorder_multiple,last_updated
+P001,Aashirvaad Atta (5kg),Staples,8,30,245.00,212.00,2,SUP-001,5,2026-12-28
+P002,Basmati Rice (1kg),Staples,140,40,120.00,96.50,3,SUP-001,10,2026-12-28
+P003,Tata Salt (1kg),Staples,150,50,28.00,22.80,2,SUP-001,20,2026-12-28
+P004,Amul Toned Milk (1L),Dairy,22,45,56.00,49.00,1,SUP-002,12,2026-12-28
+P005,Amul Curd / Dahi (400g),Dairy,60,25,35.00,29.50,2,SUP-002,10,2026-12-28
+P006,Amul Butter (100g),Dairy,18,20,60.00,52.00,2,SUP-002,10,2026-12-28
+P007,Fresh Mango Juice (1L),Beverages,16,25,110.00,86.00,4,SUP-003,6,2026-12-28
+P008,Tata Tea Gold (500g),Beverages,85,20,265.00,220.00,4,SUP-003,5,2026-12-28
+P009,Parle-G Gold Biscuits (1kg),Snacks & Spices,95,30,135.00,108.00,3,SUP-003,10,2026-12-28
+P010,Saffron / Kesar Box (1g),Snacks & Spices,48,5,350.00,270.00,7,SUP-004,5,2026-12-28
+P011,Masala Papad Pack (200g),Snacks & Spices,82,10,65.00,48.00,10,SUP-004,10,2026-12-28
+P012,Surf Excel Detergent (1kg),Household,70,25,148.00,122.00,5,SUP-004,6,2026-12-28

@@ -1,0 +1,1 @@
+purchase_id,date,supplier_id,product_id,ordered_quantity,received_quantity,purchase_cost,expected_delivery_date,purchase_status

@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Grounded Beige & Warm Brown palette — natural paper & espresso ink */
+  --color-canvas: #F5EFE6;
+  --color-surface: #FCF9F4;
+  --color-well: #ECE3D5;
+  --color-line: #DDD1BF;
+  --color-line-strong: #C4B39A;
+  --color-ink: #2B2118;
+  --color-ink-secondary: #5C4B3B;
+  --color-ink-muted: #806E5C;
+  --color-accent: #7A4E2D;
+  --color-accent-hover: #5F3B20;
+  --color-accent-soft: #EFE4D4;
+
+  /* Muted semantic tones harmonized with warm neutrals */
+  --color-danger: #A63223;
+  --color-danger-soft: #F9EAE6;
+  --color-warn: #8F5A12;
+  --color-warn-soft: #F6ECE0;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+  }
+
+  :focus-visible {
+    outline: 2px solid #7A4E2D;
+    outline-offset: 2px;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    opacity: 0.45;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background-color: #FCF9F4;
+  border: 1px solid #DDD1BF;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(43, 33, 24, 0.05);
+}
+
+.dark .surface-card {
+  background-color: #211A14;
+  border-color: #3A2E24;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.dark body {
+  background-color: #17120E;
+  color: #F2EADF;
+}

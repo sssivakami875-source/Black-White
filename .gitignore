@@ -1,0 +1,30 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / frontend
+node_modules/
+ui/node_modules/
+ui/dist/
+.vite/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.streamlit_logs/
+.vscode/
+.idea/

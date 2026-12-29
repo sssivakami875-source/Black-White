@@ -1,0 +1,481 @@
+date,product,quantity,unit_price,stock,lead_time_days
+2026-10-30,Amul Toned Milk (1L),24,56.00,76,2
+2026-10-30,Aashirvaad Atta (5kg),14,245.00,56,1
+2026-10-30,Basmati Rice (1kg),16,120.00,79,3
+2026-10-30,Tata Salt (1kg),28,28.00,112,2
+2026-10-30,Amul Curd / Dahi (400g),14,35.00,81,3
+2026-10-30,Fresh Mango Juice (1L),12,110.00,53,4
+2026-10-30,Saffron / Kesar Box (1g),2,350.00,90,7
+2026-10-30,Masala Papad Pack (200g),0,65.00,115,10
+2026-10-31,Amul Toned Milk (1L),32,56.00,44,2
+2026-10-31,Aashirvaad Atta (5kg),23,245.00,33,1
+2026-10-31,Basmati Rice (1kg),18,120.00,61,3
+2026-10-31,Tata Salt (1kg),34,28.00,78,2
+2026-10-31,Amul Curd / Dahi (400g),20,35.00,61,3
+2026-10-31,Fresh Mango Juice (1L),15,110.00,38,4
+2026-10-31,Saffron / Kesar Box (1g),1,350.00,89,7
+2026-10-31,Masala Papad Pack (200g),2,65.00,113,10
+2026-11-01,Amul Toned Milk (1L),27,56.00,112,2
+2026-11-01,Aashirvaad Atta (5kg),24,245.00,9,1
+2026-11-01,Basmati Rice (1kg),17,120.00,44,3
+2026-11-01,Tata Salt (1kg),29,28.00,169,2
+2026-11-01,Amul Curd / Dahi (400g),19,35.00,42,3
+2026-11-01,Fresh Mango Juice (1L),17,110.00,21,4
+2026-11-01,Saffron / Kesar Box (1g),0,350.00,89,7
+2026-11-01,Masala Papad Pack (200g),0,65.00,113,10
+2026-11-02,Amul Toned Milk (1L),24,56.00,88,2
+2026-11-02,Aashirvaad Atta (5kg),21,245.00,53,1
+2026-11-02,Basmati Rice (1kg),13,120.00,121,3
+2026-11-02,Tata Salt (1kg),24,28.00,145,2
+2026-11-02,Amul Curd / Dahi (400g),15,35.00,82,3
+2026-11-02,Fresh Mango Juice (1L),14,110.00,47,4
+2026-11-02,Saffron / Kesar Box (1g),0,350.00,89,7
+2026-11-02,Masala Papad Pack (200g),0,65.00,113,10
+2026-11-03,Amul Toned Milk (1L),21,56.00,67,2
+2026-11-03,Aashirvaad Atta (5kg),14,245.00,39,1
+2026-11-03,Basmati Rice (1kg),15,120.00,106,3
+2026-11-03,Tata Salt (1kg),28,28.00,117,2
+2026-11-03,Amul Curd / Dahi (400g),17,35.00,65,3
+2026-11-03,Fresh Mango Juice (1L),12,110.00,35,4
+2026-11-03,Saffron / Kesar Box (1g),1,350.00,88,7
+2026-11-03,Masala Papad Pack (200g),0,65.00,113,10
+2026-11-04,Amul Toned Milk (1L),26,56.00,41,2
+2026-11-04,Aashirvaad Atta (5kg),17,245.00,22,1
+2026-11-04,Basmati Rice (1kg),15,120.00,91,3
+2026-11-04,Tata Salt (1kg),26,28.00,91,2
+2026-11-04,Amul Curd / Dahi (400g),16,35.00,49,3
+2026-11-04,Fresh Mango Juice (1L),14,110.00,21,4
+2026-11-04,Saffron / Kesar Box (1g),2,350.00,86,7
+2026-11-04,Masala Papad Pack (200g),1,65.00,112,10
+2026-11-05,Amul Toned Milk (1L),27,56.00,109,2
+2026-11-05,Aashirvaad Atta (5kg),14,245.00,73,1
+2026-11-05,Basmati Rice (1kg),16,120.00,75,3
+2026-11-05,Tata Salt (1kg),20,28.00,71,2
+2026-11-05,Amul Curd / Dahi (400g),15,35.00,89,3
+2026-11-05,Fresh Mango Juice (1L),13,110.00,48,4
+2026-11-05,Saffron / Kesar Box (1g),1,350.00,85,7
+2026-11-05,Masala Papad Pack (200g),0,65.00,112,10
+2026-11-06,Amul Toned Milk (1L),22,56.00,87,2
+2026-11-06,Aashirvaad Atta (5kg),15,245.00,58,1
+2026-11-06,Basmati Rice (1kg),16,120.00,59,3
+2026-11-06,Tata Salt (1kg),25,28.00,166,2
+2026-11-06,Amul Curd / Dahi (400g),14,35.00,75,3
+2026-11-06,Fresh Mango Juice (1L),11,110.00,37,4
+2026-11-06,Saffron / Kesar Box (1g),0,350.00,85,7
+2026-11-06,Masala Papad Pack (200g),0,65.00,112,10
+2026-11-07,Amul Toned Milk (1L),30,56.00,57,2
+2026-11-07,Aashirvaad Atta (5kg),23,245.00,35,1
+2026-11-07,Basmati Rice (1kg),17,120.00,42,3
+2026-11-07,Tata Salt (1kg),32,28.00,134,2
+2026-11-07,Amul Curd / Dahi (400g),19,35.00,56,3
+2026-11-07,Fresh Mango Juice (1L),15,110.00,22,4
+2026-11-07,Saffron / Kesar Box (1g),1,350.00,84,7
+2026-11-07,Masala Papad Pack (200g),0,65.00,112,10
+2026-11-08,Amul Toned Milk (1L),28,56.00,29,2
+2026-11-08,Aashirvaad Atta (5kg),19,245.00,16,1
+2026-11-08,Basmati Rice (1kg),19,120.00,113,3
+2026-11-08,Tata Salt (1kg),30,28.00,104,2
+2026-11-08,Amul Curd / Dahi (400g),18,35.00,38,3
+2026-11-08,Fresh Mango Juice (1L),16,110.00,46,4
+2026-11-08,Saffron / Kesar Box (1g),1,350.00,83,7
+2026-11-08,Masala Papad Pack (200g),0,65.00,112,10
+2026-11-09,Amul Toned Milk (1L),22,56.00,102,2
+2026-11-09,Aashirvaad Atta (5kg),16,245.00,65,1
+2026-11-09,Basmati Rice (1kg),11,120.00,102,3
+2026-11-09,Tata Salt (1kg),21,28.00,83,2
+2026-11-09,Amul Curd / Dahi (400g),13,35.00,80,3
+2026-11-09,Fresh Mango Juice (1L),11,110.00,35,4
+2026-11-09,Saffron / Kesar Box (1g),2,350.00,81,7
+2026-11-09,Masala Papad Pack (200g),2,65.00,110,10
+2026-11-10,Amul Toned Milk (1L),21,56.00,81,2
+2026-11-10,Aashirvaad Atta (5kg),16,245.00,49,1
+2026-11-10,Basmati Rice (1kg),12,120.00,90,3
+2026-11-10,Tata Salt (1kg),25,28.00,58,2
+2026-11-10,Amul Curd / Dahi (400g),16,35.00,64,3
+2026-11-10,Fresh Mango Juice (1L),10,110.00,25,4
+2026-11-10,Saffron / Kesar Box (1g),0,350.00,81,7
+2026-11-10,Masala Papad Pack (200g),1,65.00,109,10
+2026-11-11,Amul Toned Milk (1L),20,56.00,61,2
+2026-11-11,Aashirvaad Atta (5kg),17,245.00,32,1
+2026-11-11,Basmati Rice (1kg),13,120.00,77,3
+2026-11-11,Tata Salt (1kg),27,28.00,151,2
+2026-11-11,Amul Curd / Dahi (400g),15,35.00,49,3
+2026-11-11,Fresh Mango Juice (1L),15,110.00,50,4
+2026-11-11,Saffron / Kesar Box (1g),1,350.00,80,7
+2026-11-11,Masala Papad Pack (200g),0,65.00,109,10
+2026-11-12,Amul Toned Milk (1L),24,56.00,37,2
+2026-11-12,Aashirvaad Atta (5kg),20,245.00,12,1
+2026-11-12,Basmati Rice (1kg),16,120.00,61,3
+2026-11-12,Tata Salt (1kg),27,28.00,124,2
+2026-11-12,Amul Curd / Dahi (400g),17,35.00,87,3
+2026-11-12,Fresh Mango Juice (1L),10,110.00,40,4
+2026-11-12,Saffron / Kesar Box (1g),0,350.00,80,7
+2026-11-12,Masala Papad Pack (200g),1,65.00,108,10
+2026-11-13,Amul Toned Milk (1L),20,56.00,112,2
+2026-11-13,Aashirvaad Atta (5kg),18,245.00,59,1
+2026-11-13,Basmati Rice (1kg),14,120.00,47,3
+2026-11-13,Tata Salt (1kg),22,28.00,102,2
+2026-11-13,Amul Curd / Dahi (400g),13,35.00,74,3
+2026-11-13,Fresh Mango Juice (1L),12,110.00,28,4
+2026-11-13,Saffron / Kesar Box (1g),0,350.00,80,7
+2026-11-13,Masala Papad Pack (200g),0,65.00,108,10
+2026-11-14,Amul Toned Milk (1L),38,56.00,74,2
+2026-11-14,Aashirvaad Atta (5kg),23,245.00,36,1
+2026-11-14,Basmati Rice (1kg),16,120.00,121,3
+2026-11-14,Tata Salt (1kg),25,28.00,77,2
+2026-11-14,Amul Curd / Dahi (400g),17,35.00,57,3
+2026-11-14,Fresh Mango Juice (1L),13,110.00,55,4
+2026-11-14,Saffron / Kesar Box (1g),1,350.00,79,7
+2026-11-14,Masala Papad Pack (200g),0,65.00,108,10
+2026-11-15,Amul Toned Milk (1L),33,56.00,41,2
+2026-11-15,Aashirvaad Atta (5kg),22,245.00,14,1
+2026-11-15,Basmati Rice (1kg),18,120.00,103,3
+2026-11-15,Tata Salt (1kg),29,28.00,168,2
+2026-11-15,Amul Curd / Dahi (400g),13,35.00,44,3
+2026-11-15,Fresh Mango Juice (1L),13,110.00,42,4
+2026-11-15,Saffron / Kesar Box (1g),0,350.00,79,7
+2026-11-15,Masala Papad Pack (200g),1,65.00,107,10
+2026-11-16,Amul Toned Milk (1L),24,56.00,112,2
+2026-11-16,Aashirvaad Atta (5kg),19,245.00,60,1
+2026-11-16,Basmati Rice (1kg),13,120.00,90,3
+2026-11-16,Tata Salt (1kg),23,28.00,145,2
+2026-11-16,Amul Curd / Dahi (400g),12,35.00,87,3
+2026-11-16,Fresh Mango Juice (1L),10,110.00,32,4
+2026-11-16,Saffron / Kesar Box (1g),0,350.00,79,7
+2026-11-16,Masala Papad Pack (200g),2,65.00,105,10
+2026-11-17,Amul Toned Milk (1L),27,56.00,85,2
+2026-11-17,Aashirvaad Atta (5kg),18,245.00,42,1
+2026-11-17,Basmati Rice (1kg),14,120.00,76,3
+2026-11-17,Tata Salt (1kg),26,28.00,119,2
+2026-11-17,Amul Curd / Dahi (400g),12,35.00,75,3
+2026-11-17,Fresh Mango Juice (1L),12,110.00,20,4
+2026-11-17,Saffron / Kesar Box (1g),0,350.00,79,7
+2026-11-17,Masala Papad Pack (200g),0,65.00,105,10
+2026-11-18,Amul Toned Milk (1L),20,56.00,65,2
+2026-11-18,Aashirvaad Atta (5kg),17,245.00,25,1
+2026-11-18,Basmati Rice (1kg),18,120.00,58,3
+2026-11-18,Tata Salt (1kg),27,28.00,92,2
+2026-11-18,Amul Curd / Dahi (400g),13,35.00,62,3
+2026-11-18,Fresh Mango Juice (1L),12,110.00,48,4
+2026-11-18,Saffron / Kesar Box (1g),0,350.00,79,7
+2026-11-18,Masala Papad Pack (200g),1,65.00,104,10
+2026-11-19,Amul Toned Milk (1L),27,56.00,38,2
+2026-11-19,Aashirvaad Atta (5kg),18,245.00,72,1
+2026-11-19,Basmati Rice (1kg),18,120.00,40,3
+2026-11-19,Tata Salt (1kg),27,28.00,65,2
+2026-11-19,Amul Curd / Dahi (400g),11,35.00,51,3
+2026-11-19,Fresh Mango Juice (1L),9,110.00,39,4
+2026-11-19,Saffron / Kesar Box (1g),0,350.00,79,7
+2026-11-19,Masala Papad Pack (200g),1,65.00,103,10
+2026-11-20,Amul Toned Milk (1L),23,56.00,110,2
+2026-11-20,Aashirvaad Atta (5kg),20,245.00,52,1
+2026-11-20,Basmati Rice (1kg),12,120.00,118,3
+2026-11-20,Tata Salt (1kg),24,28.00,161,2
+2026-11-20,Amul Curd / Dahi (400g),14,35.00,37,3
+2026-11-20,Fresh Mango Juice (1L),10,110.00,29,4
+2026-11-20,Saffron / Kesar Box (1g),1,350.00,78,7
+2026-11-20,Masala Papad Pack (200g),0,65.00,103,10
+2026-11-21,Amul Toned Milk (1L),34,56.00,76,2
+2026-11-21,Aashirvaad Atta (5kg),23,245.00,29,1
+2026-11-21,Basmati Rice (1kg),19,120.00,99,3
+2026-11-21,Tata Salt (1kg),26,28.00,135,2
+2026-11-21,Amul Curd / Dahi (400g),15,35.00,77,3
+2026-11-21,Fresh Mango Juice (1L),12,110.00,17,4
+2026-11-21,Saffron / Kesar Box (1g),1,350.00,77,7
+2026-11-21,Masala Papad Pack (200g),2,65.00,101,10
+2026-11-22,Amul Toned Milk (1L),31,56.00,45,2
+2026-11-22,Aashirvaad Atta (5kg),21,245.00,73,1
+2026-11-22,Basmati Rice (1kg),17,120.00,82,3
+2026-11-22,Tata Salt (1kg),35,28.00,100,2
+2026-11-22,Amul Curd / Dahi (400g),15,35.00,62,3
+2026-11-22,Fresh Mango Juice (1L),15,110.00,42,4
+2026-11-22,Saffron / Kesar Box (1g),0,350.00,77,7
+2026-11-22,Masala Papad Pack (200g),1,65.00,100,10
+2026-11-23,Amul Toned Milk (1L),25,56.00,115,2
+2026-11-23,Aashirvaad Atta (5kg),17,245.00,56,1
+2026-11-23,Basmati Rice (1kg),12,120.00,70,3
+2026-11-23,Tata Salt (1kg),27,28.00,73,2
+2026-11-23,Amul Curd / Dahi (400g),13,35.00,49,3
+2026-11-23,Fresh Mango Juice (1L),14,110.00,28,4
+2026-11-23,Saffron / Kesar Box (1g),3,350.00,74,7
+2026-11-23,Masala Papad Pack (200g),1,65.00,99,10
+2026-11-24,Amul Toned Milk (1L),28,56.00,87,2
+2026-11-24,Aashirvaad Atta (5kg),15,245.00,41,1
+2026-11-24,Basmati Rice (1kg),13,120.00,57,3
+2026-11-24,Tata Salt (1kg),20,28.00,173,2
+2026-11-24,Amul Curd / Dahi (400g),12,35.00,92,3
+2026-11-24,Fresh Mango Juice (1L),9,110.00,59,4
+2026-11-24,Saffron / Kesar Box (1g),2,350.00,72,7
+2026-11-24,Masala Papad Pack (200g),0,65.00,99,10
+2026-11-25,Amul Toned Milk (1L),27,56.00,60,2
+2026-11-25,Aashirvaad Atta (5kg),17,245.00,24,1
+2026-11-25,Basmati Rice (1kg),11,120.00,46,3
+2026-11-25,Tata Salt (1kg),22,28.00,151,2
+2026-11-25,Amul Curd / Dahi (400g),15,35.00,77,3
+2026-11-25,Fresh Mango Juice (1L),8,110.00,51,4
+2026-11-25,Saffron / Kesar Box (1g),2,350.00,70,7
+2026-11-25,Masala Papad Pack (200g),0,65.00,99,10
+2026-11-26,Amul Toned Milk (1L),23,56.00,37,2
+2026-11-26,Aashirvaad Atta (5kg),18,245.00,71,1
+2026-11-26,Basmati Rice (1kg),18,120.00,118,3
+2026-11-26,Tata Salt (1kg),24,28.00,127,2
+2026-11-26,Amul Curd / Dahi (400g),11,35.00,66,3
+2026-11-26,Fresh Mango Juice (1L),11,110.00,40,4
+2026-11-26,Saffron / Kesar Box (1g),0,350.00,70,7
+2026-11-26,Masala Papad Pack (200g),0,65.00,99,10
+2026-11-27,Amul Toned Milk (1L),24,56.00,108,2
+2026-11-27,Aashirvaad Atta (5kg),14,245.00,57,1
+2026-11-27,Basmati Rice (1kg),14,120.00,104,3
+2026-11-27,Tata Salt (1kg),26,28.00,101,2
+2026-11-27,Amul Curd / Dahi (400g),12,35.00,54,3
+2026-11-27,Fresh Mango Juice (1L),9,110.00,31,4
+2026-11-27,Saffron / Kesar Box (1g),1,350.00,69,7
+2026-11-27,Masala Papad Pack (200g),0,65.00,99,10
+2026-11-28,Amul Toned Milk (1L),32,56.00,76,2
+2026-11-28,Aashirvaad Atta (5kg),23,245.00,34,1
+2026-11-28,Basmati Rice (1kg),18,120.00,86,3
+2026-11-28,Tata Salt (1kg),31,28.00,70,2
+2026-11-28,Amul Curd / Dahi (400g),14,35.00,40,3
+2026-11-28,Fresh Mango Juice (1L),11,110.00,20,4
+2026-11-28,Saffron / Kesar Box (1g),0,350.00,69,7
+2026-11-28,Masala Papad Pack (200g),1,65.00,98,10
+2026-11-29,Amul Toned Milk (1L),29,56.00,47,2
+2026-11-29,Aashirvaad Atta (5kg),20,245.00,14,1
+2026-11-29,Basmati Rice (1kg),21,120.00,65,3
+2026-11-29,Tata Salt (1kg),34,28.00,156,2
+2026-11-29,Amul Curd / Dahi (400g),14,35.00,81,3
+2026-11-29,Fresh Mango Juice (1L),9,110.00,51,4
+2026-11-29,Saffron / Kesar Box (1g),5,350.00,64,7
+2026-11-29,Masala Papad Pack (200g),1,65.00,97,10
+2026-11-30,Amul Toned Milk (1L),24,56.00,23,2
+2026-11-30,Aashirvaad Atta (5kg),18,245.00,61,1
+2026-11-30,Basmati Rice (1kg),18,120.00,47,3
+2026-11-30,Tata Salt (1kg),19,28.00,137,2
+2026-11-30,Amul Curd / Dahi (400g),11,35.00,70,3
+2026-11-30,Fresh Mango Juice (1L),10,110.00,41,4
+2026-11-30,Saffron / Kesar Box (1g),0,350.00,64,7
+2026-11-30,Masala Papad Pack (200g),0,65.00,97,10
+2026-12-01,Amul Toned Milk (1L),20,56.00,98,2
+2026-12-01,Aashirvaad Atta (5kg),18,245.00,43,1
+2026-12-01,Basmati Rice (1kg),18,120.00,119,3
+2026-12-01,Tata Salt (1kg),23,28.00,114,2
+2026-12-01,Amul Curd / Dahi (400g),12,35.00,58,3
+2026-12-01,Fresh Mango Juice (1L),9,110.00,32,4
+2026-12-01,Saffron / Kesar Box (1g),0,350.00,64,7
+2026-12-01,Masala Papad Pack (200g),1,65.00,96,10
+2026-12-02,Amul Toned Milk (1L),28,56.00,70,2
+2026-12-02,Aashirvaad Atta (5kg),19,245.00,24,1
+2026-12-02,Basmati Rice (1kg),18,120.00,101,3
+2026-12-02,Tata Salt (1kg),31,28.00,83,2
+2026-12-02,Amul Curd / Dahi (400g),11,35.00,47,3
+2026-12-02,Fresh Mango Juice (1L),12,110.00,20,4
+2026-12-02,Saffron / Kesar Box (1g),2,350.00,62,7
+2026-12-02,Masala Papad Pack (200g),1,65.00,95,10
+2026-12-03,Amul Toned Milk (1L),27,56.00,43,2
+2026-12-03,Aashirvaad Atta (5kg),15,245.00,74,1
+2026-12-03,Basmati Rice (1kg),16,120.00,85,3
+2026-12-03,Tata Salt (1kg),27,28.00,56,2
+2026-12-03,Amul Curd / Dahi (400g),12,35.00,90,3
+2026-12-03,Fresh Mango Juice (1L),10,110.00,50,4
+2026-12-03,Saffron / Kesar Box (1g),1,350.00,61,7
+2026-12-03,Masala Papad Pack (200g),1,65.00,94,10
+2026-12-04,Amul Toned Milk (1L),21,56.00,117,2
+2026-12-04,Aashirvaad Atta (5kg),16,245.00,58,1
+2026-12-04,Basmati Rice (1kg),18,120.00,67,3
+2026-12-04,Tata Salt (1kg),29,28.00,147,2
+2026-12-04,Amul Curd / Dahi (400g),9,35.00,81,3
+2026-12-04,Fresh Mango Juice (1L),7,110.00,43,4
+2026-12-04,Saffron / Kesar Box (1g),0,350.00,61,7
+2026-12-04,Masala Papad Pack (200g),1,65.00,93,10
+2026-12-05,Amul Toned Milk (1L),32,56.00,85,2
+2026-12-05,Aashirvaad Atta (5kg),26,245.00,32,1
+2026-12-05,Basmati Rice (1kg),20,120.00,47,3
+2026-12-05,Tata Salt (1kg),27,28.00,120,2
+2026-12-05,Amul Curd / Dahi (400g),12,35.00,69,3
+2026-12-05,Fresh Mango Juice (1L),11,110.00,32,4
+2026-12-05,Saffron / Kesar Box (1g),2,350.00,59,7
+2026-12-05,Masala Papad Pack (200g),1,65.00,92,10
+2026-12-06,Amul Toned Milk (1L),27,56.00,58,2
+2026-12-06,Aashirvaad Atta (5kg),26,245.00,6,1
+2026-12-06,Basmati Rice (1kg),19,120.00,118,3
+2026-12-06,Tata Salt (1kg),36,28.00,84,2
+2026-12-06,Amul Curd / Dahi (400g),10,35.00,59,3
+2026-12-06,Fresh Mango Juice (1L),11,110.00,21,4
+2026-12-06,Saffron / Kesar Box (1g),0,350.00,59,7
+2026-12-06,Masala Papad Pack (200g),2,65.00,90,10
+2026-12-07,Amul Toned Milk (1L),23,56.00,35,2
+2026-12-07,Aashirvaad Atta (5kg),17,245.00,54,1
+2026-12-07,Basmati Rice (1kg),15,120.00,103,3
+2026-12-07,Tata Salt (1kg),29,28.00,55,2
+2026-12-07,Amul Curd / Dahi (400g),11,35.00,48,3
+2026-12-07,Fresh Mango Juice (1L),7,110.00,54,4
+2026-12-07,Saffron / Kesar Box (1g),0,350.00,59,7
+2026-12-07,Masala Papad Pack (200g),1,65.00,89,10
+2026-12-08,Amul Toned Milk (1L),23,56.00,107,2
+2026-12-08,Aashirvaad Atta (5kg),18,245.00,36,1
+2026-12-08,Basmati Rice (1kg),17,120.00,86,3
+2026-12-08,Tata Salt (1kg),28,28.00,147,2
+2026-12-08,Amul Curd / Dahi (400g),12,35.00,91,3
+2026-12-08,Fresh Mango Juice (1L),10,110.00,44,4
+2026-12-08,Saffron / Kesar Box (1g),1,350.00,58,7
+2026-12-08,Masala Papad Pack (200g),1,65.00,88,10
+2026-12-09,Amul Toned Milk (1L),19,56.00,88,2
+2026-12-09,Aashirvaad Atta (5kg),21,245.00,15,1
+2026-12-09,Basmati Rice (1kg),14,120.00,72,3
+2026-12-09,Tata Salt (1kg),28,28.00,119,2
+2026-12-09,Amul Curd / Dahi (400g),11,35.00,80,3
+2026-12-09,Fresh Mango Juice (1L),6,110.00,38,4
+2026-12-09,Saffron / Kesar Box (1g),0,350.00,58,7
+2026-12-09,Masala Papad Pack (200g),0,65.00,88,10
+2026-12-10,Amul Toned Milk (1L),23,56.00,65,2
+2026-12-10,Aashirvaad Atta (5kg),19,245.00,61,1
+2026-12-10,Basmati Rice (1kg),16,120.00,56,3
+2026-12-10,Tata Salt (1kg),29,28.00,90,2
+2026-12-10,Amul Curd / Dahi (400g),7,35.00,73,3
+2026-12-10,Fresh Mango Juice (1L),5,110.00,33,4
+2026-12-10,Saffron / Kesar Box (1g),1,350.00,57,7
+2026-12-10,Masala Papad Pack (200g),1,65.00,87,10
+2026-12-11,Amul Toned Milk (1L),26,56.00,39,2
+2026-12-11,Aashirvaad Atta (5kg),19,245.00,42,1
+2026-12-11,Basmati Rice (1kg),16,120.00,40,3
+2026-12-11,Tata Salt (1kg),29,28.00,61,2
+2026-12-11,Amul Curd / Dahi (400g),8,35.00,65,3
+2026-12-11,Fresh Mango Juice (1L),8,110.00,25,4
+2026-12-11,Saffron / Kesar Box (1g),1,350.00,56,7
+2026-12-11,Masala Papad Pack (200g),2,65.00,85,10
+2026-12-12,Amul Toned Milk (1L),31,56.00,103,2
+2026-12-12,Aashirvaad Atta (5kg),25,245.00,17,1
+2026-12-12,Basmati Rice (1kg),15,120.00,115,3
+2026-12-12,Tata Salt (1kg),30,28.00,151,2
+2026-12-12,Amul Curd / Dahi (400g),8,35.00,57,3
+2026-12-12,Fresh Mango Juice (1L),6,110.00,59,4
+2026-12-12,Saffron / Kesar Box (1g),0,350.00,56,7
+2026-12-12,Masala Papad Pack (200g),3,65.00,82,10
+2026-12-13,Amul Toned Milk (1L),36,56.00,67,2
+2026-12-13,Aashirvaad Atta (5kg),23,245.00,59,1
+2026-12-13,Basmati Rice (1kg),21,120.00,94,3
+2026-12-13,Tata Salt (1kg),34,28.00,117,2
+2026-12-13,Amul Curd / Dahi (400g),8,35.00,49,3
+2026-12-13,Fresh Mango Juice (1L),8,110.00,51,4
+2026-12-13,Saffron / Kesar Box (1g),1,350.00,55,7
+2026-12-13,Masala Papad Pack (200g),0,65.00,82,10
+2026-12-14,Amul Toned Milk (1L),28,56.00,39,2
+2026-12-14,Aashirvaad Atta (5kg),22,245.00,37,1
+2026-12-14,Basmati Rice (1kg),12,120.00,82,3
+2026-12-14,Tata Salt (1kg),29,28.00,88,2
+2026-12-14,Amul Curd / Dahi (400g),7,35.00,97,3
+2026-12-14,Fresh Mango Juice (1L),8,110.00,43,4
+2026-12-14,Saffron / Kesar Box (1g),2,350.00,53,7
+2026-12-14,Masala Papad Pack (200g),0,65.00,82,10
+2026-12-15,Amul Toned Milk (1L),24,56.00,110,2
+2026-12-15,Aashirvaad Atta (5kg),16,245.00,21,1
+2026-12-15,Basmati Rice (1kg),14,120.00,68,3
+2026-12-15,Tata Salt (1kg),29,28.00,59,2
+2026-12-15,Amul Curd / Dahi (400g),8,35.00,89,3
+2026-12-15,Fresh Mango Juice (1L),8,110.00,35,4
+2026-12-15,Saffron / Kesar Box (1g),0,350.00,53,7
+2026-12-15,Masala Papad Pack (200g),1,65.00,81,10
+2026-12-16,Amul Toned Milk (1L),21,56.00,89,2
+2026-12-16,Aashirvaad Atta (5kg),20,245.00,66,1
+2026-12-16,Basmati Rice (1kg),15,120.00,53,3
+2026-12-16,Tata Salt (1kg),32,28.00,147,2
+2026-12-16,Amul Curd / Dahi (400g),8,35.00,81,3
+2026-12-16,Fresh Mango Juice (1L),7,110.00,28,4
+2026-12-16,Saffron / Kesar Box (1g),0,350.00,53,7
+2026-12-16,Masala Papad Pack (200g),0,65.00,81,10
+2026-12-17,Amul Toned Milk (1L),31,56.00,58,2
+2026-12-17,Aashirvaad Atta (5kg),18,245.00,48,1
+2026-12-17,Basmati Rice (1kg),16,120.00,127,3
+2026-12-17,Tata Salt (1kg),31,28.00,116,2
+2026-12-17,Amul Curd / Dahi (400g),6,35.00,75,3
+2026-12-17,Fresh Mango Juice (1L),8,110.00,60,4
+2026-12-17,Saffron / Kesar Box (1g),1,350.00,52,7
+2026-12-17,Masala Papad Pack (200g),0,65.00,81,10
+2026-12-18,Amul Toned Milk (1L),21,56.00,37,2
+2026-12-18,Aashirvaad Atta (5kg),14,245.00,34,1
+2026-12-18,Basmati Rice (1kg),13,120.00,114,3
+2026-12-18,Tata Salt (1kg),27,28.00,89,2
+2026-12-18,Amul Curd / Dahi (400g),7,35.00,68,3
+2026-12-18,Fresh Mango Juice (1L),10,110.00,50,4
+2026-12-18,Saffron / Kesar Box (1g),0,350.00,52,7
+2026-12-18,Masala Papad Pack (200g),1,65.00,80,10
+2026-12-19,Amul Toned Milk (1L),31,56.00,101,2
+2026-12-19,Aashirvaad Atta (5kg),23,245.00,11,1
+2026-12-19,Basmati Rice (1kg),19,120.00,95,3
+2026-12-19,Tata Salt (1kg),36,28.00,53,2
+2026-12-19,Amul Curd / Dahi (400g),8,35.00,60,3
+2026-12-19,Fresh Mango Juice (1L),10,110.00,40,4
+2026-12-19,Saffron / Kesar Box (1g),1,350.00,51,7
+2026-12-19,Masala Papad Pack (200g),0,65.00,80,10
+2026-12-20,Amul Toned Milk (1L),33,56.00,68,2
+2026-12-20,Aashirvaad Atta (5kg),27,245.00,49,1
+2026-12-20,Basmati Rice (1kg),19,120.00,76,3
+2026-12-20,Tata Salt (1kg),36,28.00,137,2
+2026-12-20,Amul Curd / Dahi (400g),8,35.00,52,3
+2026-12-20,Fresh Mango Juice (1L),8,110.00,32,4
+2026-12-20,Saffron / Kesar Box (1g),1,350.00,50,7
+2026-12-20,Masala Papad Pack (200g),1,65.00,79,10
+2026-12-21,Amul Toned Milk (1L),27,56.00,41,2
+2026-12-21,Aashirvaad Atta (5kg),20,245.00,29,1
+2026-12-21,Basmati Rice (1kg),17,120.00,59,3
+2026-12-21,Tata Salt (1kg),30,28.00,107,2
+2026-12-21,Amul Curd / Dahi (400g),6,35.00,46,3
+2026-12-21,Fresh Mango Juice (1L),7,110.00,25,4
+2026-12-21,Saffron / Kesar Box (1g),0,350.00,50,7
+2026-12-21,Masala Papad Pack (200g),0,65.00,79,10
+2026-12-22,Amul Toned Milk (1L),21,56.00,115,2
+2026-12-22,Aashirvaad Atta (5kg),18,245.00,76,1
+2026-12-22,Basmati Rice (1kg),11,120.00,48,3
+2026-12-22,Tata Salt (1kg),24,28.00,83,2
+2026-12-22,Amul Curd / Dahi (400g),9,35.00,92,3
+2026-12-22,Fresh Mango Juice (1L),8,110.00,57,4
+2026-12-22,Saffron / Kesar Box (1g),1,350.00,49,7
+2026-12-22,Masala Papad Pack (200g),0,65.00,79,10
+2026-12-23,Amul Toned Milk (1L),24,56.00,91,2
+2026-12-23,Aashirvaad Atta (5kg),24,245.00,52,1
+2026-12-23,Basmati Rice (1kg),16,120.00,122,3
+2026-12-23,Tata Salt (1kg),27,28.00,56,2
+2026-12-23,Amul Curd / Dahi (400g),7,35.00,85,3
+2026-12-23,Fresh Mango Juice (1L),4,110.00,53,4
+2026-12-23,Saffron / Kesar Box (1g),0,350.00,49,7
+2026-12-23,Masala Papad Pack (200g),1,65.00,78,10
+2026-12-24,Amul Toned Milk (1L),28,56.00,63,2
+2026-12-24,Aashirvaad Atta (5kg),19,245.00,33,1
+2026-12-24,Basmati Rice (1kg),17,120.00,105,3
+2026-12-24,Tata Salt (1kg),27,28.00,149,2
+2026-12-24,Amul Curd / Dahi (400g),8,35.00,77,3
+2026-12-24,Fresh Mango Juice (1L),9,110.00,44,4
+2026-12-24,Saffron / Kesar Box (1g),3,350.00,46,7
+2026-12-24,Masala Papad Pack (200g),0,65.00,78,10
+2026-12-25,Amul Toned Milk (1L),25,56.00,38,2
+2026-12-25,Aashirvaad Atta (5kg),22,245.00,11,1
+2026-12-25,Basmati Rice (1kg),16,120.00,89,3
+2026-12-25,Tata Salt (1kg),30,28.00,119,2
+2026-12-25,Amul Curd / Dahi (400g),9,35.00,68,3
+2026-12-25,Fresh Mango Juice (1L),5,110.00,39,4
+2026-12-25,Saffron / Kesar Box (1g),0,350.00,46,7
+2026-12-25,Masala Papad Pack (200g),1,65.00,77,10
+2026-12-26,Amul Toned Milk (1L),28,56.00,105,2
+2026-12-26,Aashirvaad Atta (5kg),26,245.00,50,1
+2026-12-26,Basmati Rice (1kg),18,120.00,71,3
+2026-12-26,Tata Salt (1kg),39,28.00,80,2
+2026-12-26,Amul Curd / Dahi (400g),3,35.00,65,3
+2026-12-26,Fresh Mango Juice (1L),6,110.00,33,4
+2026-12-26,Saffron / Kesar Box (1g),0,350.00,46,7
+2026-12-26,Masala Papad Pack (200g),1,65.00,76,10
+2026-12-27,Amul Toned Milk (1L),32,56.00,73,2
+2026-12-27,Aashirvaad Atta (5kg),24,245.00,26,1
+2026-12-27,Basmati Rice (1kg),19,120.00,52,3
+2026-12-27,Tata Salt (1kg),36,28.00,164,2
+2026-12-27,Amul Curd / Dahi (400g),5,35.00,60,3
+2026-12-27,Fresh Mango Juice (1L),8,110.00,25,4
+2026-12-27,Saffron / Kesar Box (1g),0,350.00,46,7
+2026-12-27,Masala Papad Pack (200g),1,65.00,75,10
+2026-12-28,Amul Toned Milk (1L),27,56.00,46,2
+2026-12-28,Aashirvaad Atta (5kg),23,245.00,3,1
+2026-12-28,Basmati Rice (1kg),15,120.00,127,3
+2026-12-28,Tata Salt (1kg),28,28.00,136,2
+2026-12-28,Amul Curd / Dahi (400g),4,35.00,56,3
+2026-12-28,Fresh Mango Juice (1L),4,110.00,21,4
+2026-12-28,Saffron / Kesar Box (1g),0,350.00,46,7
+2026-12-28,Masala Papad Pack (200g),0,65.00,75,10
