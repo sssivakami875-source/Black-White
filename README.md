@@ -76,7 +76,7 @@ python -m venv .venv
 .\.venv\Scripts\streamlit.exe run app.py
 ```
 
-Open http://localhost:5173/. Use the Data Management page to upload your own files or download templates.
+Open http://localhost:5173. Use the Data Management page to upload your own files or download templates.
 
 ## Screenshots
 Screenshots to be added.
