@@ -87,7 +87,7 @@ npm install
 npm run dev
 ```
 
-Open **http://localhost:5173**.
+Open **http://localhost:5174/**.
 
 ## Screenshots
 <img width="1920" height="1080" alt="Screenshot 2026-12-29 144137" src="https://github.com/user-attachments/assets/777163a1-d71b-44f6-8a82-769ac260353b" />
