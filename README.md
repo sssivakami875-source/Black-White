@@ -90,7 +90,13 @@ npm run dev
 Open **http://localhost:5173**.
 
 ## Screenshots
-Screenshots to be added.
+<img width="1920" height="1080" alt="Screenshot 2026-12-29 144137" src="https://github.com/user-attachments/assets/777163a1-d71b-44f6-8a82-769ac260353b" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-29 144149" src="https://github.com/user-attachments/assets/42dad151-8f2a-4b2d-b02e-5354f5fade26" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-29 144201" src="https://github.com/user-attachments/assets/e47b7e9d-1707-4347-8e8e-9a7193ccd7fa" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-29 144210" src="https://github.com/user-attachments/assets/051c9a38-b543-41e0-bc15-bb7bab7c7c7c" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-29 144220" src="https://github.com/user-attachments/assets/ed99cffd-a1d5-4808-9356-953734a52a6e" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-29 144231" src="https://github.com/user-attachments/assets/f0aec84d-5b9d-4208-aa82-44b646d60dc6" />
+
 
 ## Project Demo
 Live demo at the hackathon.
