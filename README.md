@@ -1,2 +1,11 @@
-# Black-White
-**Smart Purchase Planner** helps shop owners spend a limited budget wisely. It suggests which items to buy first, based on stock, expected sales and delivery time, and creates a supplier order. It also shows how discounting slow items could free up cash.
+## Basic Details
+
+**Team Name:** Black&White
+
+**Team Members:**
+- Shreya - Adi Shankara Institute of Engineering and Technology
+- Aswani - Adi Shankara Institute of Engineering and Technology
+- Sivakami - Adi Shankara Institute of Engineering and Technology
+- Akshara - Adi Shankara Institute of Engineering and Technology
+
+**Hosted Project Link (if available):** Not hosted. Runs locally.
